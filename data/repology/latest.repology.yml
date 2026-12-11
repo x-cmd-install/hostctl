@@ -1,12 +1,15 @@
-- repo: wakemeops
-  subrepo: terminal
+- repo: freebsd
+  srcname: sysutils/hostctl
   binname: hostctl
-  visiblename: hostctl
-  version: 1.1.1
-  origversion: 1.1.1-1~ops2deb
-  status: legacy
+  visiblename: sysutils/hostctl
+  version: 1.1.4
+  origversion: 1.1.4_36
+  status: newest
+  summary: Command-line tool to manage your hosts file
   maintainers:
-    - ops2deb@upciti.com
+    - ports@freebsd.org
+  categories:
+    - sysutils
 - repo: altsisyphus
   srcname: hostctl
   binnames:
@@ -49,18 +52,6 @@
     - guumaster@aur
   licenses:
     - MIT
-- repo: freebsd
-  srcname: sysutils/hostctl
-  binname: hostctl
-  visiblename: sysutils/hostctl
-  version: 1.1.4
-  origversion: 1.1.4_35
-  status: newest
-  summary: Command-line tool to manage your hosts file
-  maintainers:
-    - lcook@freebsd.org
-  categories:
-    - sysutils
 - repo: nix_stable_24_05
   srcname: hostctl
   visiblename: hostctl
@@ -116,6 +107,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: hostctl
+  visiblename: hostctl
+  version: 1.1.4
+  origversion: null
+  status: newest
+  summary: CLI tool to manage the /etc/hosts file
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: hostctl
   visiblename: hostctl
@@ -160,6 +162,15 @@
   visiblename: hostctl
   version: 1.1.2
   origversion: 1.1.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: hostctl
+  visiblename: hostctl
+  version: 1.1.1
+  origversion: 1.1.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
